@@ -7,7 +7,6 @@
 
 | Periodo | Attività | Scopo |
 |---|---|---|
-
 | Settembre – ottobre 2026 | Progettazione: responsabilità, classi, package, regole e bilanciamento | Revisione critica delle mie proposte e suggerimenti alternativi |
 | Ottobre 2026 | Revisione del codice da me scritto (`Personaggio`, `Avventuriero`, abilità, `Battaglia`, `Mappa`) | Individuazione di errori e problemi di stile |
 | Ottobre 2026 | Generazione di codice: versioni corrette di `Personaggio` e `Avventuriero`; `TipoAvventuriero`, `TipoMostro`, il metodo `usa` delle abilità, `Battaglia`, `EsitoTurno` | Implementazione a partire dalle scelte progettuali concordate |
