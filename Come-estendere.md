@@ -27,7 +27,7 @@ La disposizione di caselle, mostri e porta è definita nel costruttore di `Mappa
 Nuovi tipi di casella (ad esempio muri o trappole) si aggiungono in `TipoCasella`; `MURO` è già previsto.
 
 ## Nuova azione in battaglia
-Le azioni sono metodi di `Battaglia` (`attaccoBase`, `usaAbilita`). Una nuova azione, come la pozione, si aggiunge con un nuovo metodo che riusa la conclusione del turno (contrattacco ed `EsitoTurno`). Con molte azioni, l'evoluzione prevista è un'interfaccia `Azione` (pattern Command).
+Le azioni sono metodi di `Battaglia` (`attaccoBase`, `usaAbilita`). Una nuova azione, come la pozione, si aggiunge con un nuovo metodo che riusa la conclusione del turno (contrattacco ed `EsitoTurno`). Con molte azioni, l'evoluzione prevista è un'interfaccia `Azione`.
 
 ## Nuove regole di ricompensa
 Le percentuali sono costanti in `Partita` (`BONUS_HP`, `BONUS_AD`, `CURA_VITTORIA`); regole diverse si applicano modificando `assegnaRicompensa`, senza toccare `Battaglia` né `Personaggio`.
