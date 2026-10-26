@@ -51,7 +51,7 @@ Il modello non conosce né la vista né la persistenza: può essere usato da int
 | Principio | Applicazione | Limiti noti |
 |---|---|---|
 | **S** – Single Responsibility | Ogni classe ha una sola responsabilità (tabella sopra) | La descrizione dei tipi è nel modello; per supportare più lingue andrebbe spostata nella vista |
-| **O** – Open/Closed | Una nuova abilità o una nuova direzione si aggiungono senza modificare `Battaglia` o `Mappa`; la ricarica è definita da ogni abilità | Un nuovo tipo nel catalogo richiede una nuova costante nell'enum (modifica localizzata). Nuove azioni di battaglia richiedono un nuovo metodo (evoluzione possibile: pattern Command) |
+| **O** – Open/Closed | Una nuova abilità o una nuova direzione si aggiungono senza modificare `Battaglia` o `Mappa`; la ricarica è definita da ogni abilità | Un nuovo tipo nel catalogo richiede una nuova costante nell'enum (modifica localizzata). Nuove azioni di battaglia richiedono un nuovo metodo |
 | **L** – Liskov Substitution | `Avventuriero` e `Mostro` sono utilizzabili ovunque serva un `Personaggio`; ogni abilità rispetta il contratto di `Abilita` | — |
 | **I** – Interface Segregation | `Abilita` e `DiarioRepository` contengono solo i metodi necessari a tutte le implementazioni | — |
 | **D** – Dependency Inversion | `Battaglia` dipende da `Abilita`; l'applicazione dipende da `DiarioRepository`; le classi concrete sono create solo nei cataloghi e nel punto di avvio | — |
