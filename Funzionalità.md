@@ -49,9 +49,21 @@ I valori sono arrotondati per eccesso.
 ### Diario delle avventure
 Ogni partita conclusa viene registrata con nome, tipo di avventuriero, numero di nemici sconfitti ed esito. Il diario è salvato su file e consultabile dalla schermata iniziale.
 
+## Schermate
+| Schermata | Contenuto |
+|---|---|
+| Home | Scelta del nome, accesso a guida e diario |
+| Guida | Regole del gioco |
+| Scelta | Carte dei tipi di avventuriero con statistiche e abilità |
+| Storia | Racconto iniziale con nome e tipo dell'avventuriero |
+| Mappa | Caverna buia illuminata attorno all'eroe, movimento con WASD o frecce |
+| Battaglia | Barre della vita, registro dei turni, attacco base e abilità |
+| Vittoria | Potenziamenti ottenuti e mostri rimasti |
+| Sconfitta | Riepilogo e possibilità di riprovare con lo stesso avventuriero |
+| Diario | Partite concluse, dalla più recente |
+
 ## Stato dello sviluppo
-- **Completato:** modello del gioco (personaggi, abilità, battaglia, mappa, partita) e persistenza del diario.
-- **In sviluppo:** interfaccia grafica JavaFX in stile pixel-art.
+La demo è completa: modello, persistenza del diario e interfaccia grafica JavaFX in stile pixel-art.
 
 ## Funzionalità previste per le versioni future
 - **Tank:** nuovo tipo di avventuriero con armatura che riduce i danni subiti.
