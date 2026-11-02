@@ -28,7 +28,11 @@ Il modello non conosce né la vista né la persistenza: può essere usato da int
 | Collegare esplorazione e combattimento, assegnare le ricompense, stabilire la fine della partita | `Partita` |
 | Riassumere una partita conclusa | `VoceDiario` |
 | Salvare e leggere il diario | `DiarioRepository` e le sue implementazioni |
-| Trasformare i dati del modello in testi e grafica | Vista |
+| Passare da una schermata all'altra e registrare le partite concluse nel diario | `Navigatore` |
+| Costruire una schermata e inoltrare al modello le azioni del giocatore | Classi `Pagina*` |
+| Trasformare i dati restituiti dal modello in testi | `Narratore` |
+| Caricare immagini, testi, font e foglio di stile | `Risorse` |
+| Mostrare messaggi e richieste di conferma | `Dialoghi` |
 
 ## Scelte di progetto
 
@@ -45,6 +49,8 @@ Il modello non conosce né la vista né la persistenza: può essere usato da int
 - **Persistenza dietro un'interfaccia.** Il resto dell'applicazione dipende da `DiarioRepository` e non dalla sua implementazione JSON; gli errori sono segnalati con un'eccezione indipendente dalla tecnologia (`PersistenzaException`).
 
 - **Protezione dello stato.** Lo stato dei personaggi cambia solo attraverso azioni di gioco (`subisciDanno`, `cura`, `potenzia`) che rispettano i limiti; non esistono setter. Le azioni non consentite nello stato corrente (muoversi durante una battaglia, usare un'abilità non pronta, agire a partita conclusa) sono segnalate con `IllegalStateException`.
+
+- **Una sola scena.** La finestra usa un'unica `Scene`; il `Navigatore` cambia schermata sostituendone la radice. Le pagine non si conoscono tra loro: per spostarsi chiedono al navigatore.
 
 ## Principi SOLID
 
