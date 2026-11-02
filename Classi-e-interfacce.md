@@ -41,6 +41,37 @@
 | Classe | `JsonDiarioRepository` | Implementazione su file JSON nella cartella dell'utente |
 | Classe | `PersistenzaException` | Errore di salvataggio o lettura, indipendente dalla tecnologia usata |
 
+## `view`
+
+| Tipo | Nome | Responsabilità |
+|---|---|---|
+| Interfaccia | `Pagina` | Contratto di una schermata: `getRadice` restituisce il contenuto, `mostrata` viene chiamato quando la schermata diventa visibile |
+| Classe | `Navigatore` | Mostra le schermate nell'unica scena e registra nel diario le partite concluse |
+| Classe | `Risorse` | Caricamento di immagini, sprite, testi, font e foglio di stile |
+| Classe | `Narratore` | Testi della battaglia, delle ricompense e degli esiti, costruiti dai dati del modello |
+| Classe | `Dialoghi` | Finestre di messaggio e di conferma |
+
+## `view.pagine`
+
+| Nome | Schermata |
+|---|---|
+| `PaginaHome` | Schermata iniziale e scelta del nome |
+| `PaginaGuida` | Regole del gioco, lette da `guida.txt` |
+| `PaginaScelta` | Scelta del tipo, con una carta per ogni costante di `TipoAvventuriero` |
+| `PaginaStoria` | Racconto iniziale, letto da `storia.txt` |
+| `PaginaMappa` | Caverna disegnata su `Canvas`, movimento da tastiera |
+| `PaginaBattaglia` | Battaglia a turni |
+| `PaginaVittoria` | Riepilogo di una battaglia vinta |
+| `PaginaSconfitta` | Schermata di sconfitta |
+| `PaginaDiario` | Elenco delle partite concluse |
+
+## Avvio
+
+| Nome | Responsabilità |
+|---|---|
+| `Launcher` | Punto di ingresso; avvia `LumenApp` |
+| `LumenApp` | Crea la finestra, la scena e il navigatore con il diario JSON |
+
 ## Relazioni principali
 
 ```
