@@ -1,7 +1,7 @@
 # Dichiarazione di uso di strumenti di AI
 
 ## Strumenti utilizzati
-- **Claude (Anthropic)**: usato in conversazione durante lo sviluppo, come supporto per la configurazione dell'ambiente, il confronto sulle scelte di progetto, la revisione del codice, della documentazione e della grafica.
+- **Claude (Anthropic)**: usato in conversazione durante lo sviluppo, come supporto per la configurazione dell'ambiente, il confronto sulle scelte di progetto, la revisione del codice, della documentazione e della grafica. **GitHub Copilot**: usato durante lo sviluppo per una scrittura del codice più veloce e anche per il javadoc
 
 ## Ambiti di utilizzo
 
