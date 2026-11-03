@@ -40,8 +40,8 @@ File JSON, scritto e letto con la libreria **Gson**:
 La cartella dell'utente è ottenuta con `System.getProperty("user.home")`, quindi il salvataggio funziona su qualunque sistema operativo e indipendentemente dalla cartella da cui viene avviato il gioco. La cartella `.lumen` viene creata se non esiste.
 
 ### Flusso
-1. Quando la partita termina (`Partita.isFinita()`), viene creata la voce con `VoceDiario.daPartita(partita)`.
-2. La voce viene passata a `DiarioRepository.salva(...)`.
+1. Quando la partita termina (porta attraversata, sconfitta o abbandono), il `Navigatore` crea la voce con `VoceDiario.daPartita(partita)`.
+2. La voce viene passata a `DiarioRepository.salva(...)`; se il salvataggio non riesce, il giocatore viene avvisato senza interrompere il gioco.
 3. La schermata del diario legge le voci con `DiarioRepository.caricaTutte()`.
 
 ## Garanzie
@@ -50,3 +50,7 @@ La cartella dell'utente è ottenuta con `System.getProperty("user.home")`, quind
 - **Gestione degli errori:** gli errori di file o di formato sono segnalati con `PersistenzaException`, senza esporre dettagli dell'implementazione.
 - **Chiusura delle risorse:** i file sono gestiti con *try-with-resources*.
 - **Primo avvio:** se il file non esiste, il diario risulta vuoto.
+
+## Nuova schermata
+1. Creare in `view.pagine` una classe che implementi `Pagina`.
+2. Aggiungere al `Navigatore` un metodo `vaiAllaPagina…` che la mostri.
