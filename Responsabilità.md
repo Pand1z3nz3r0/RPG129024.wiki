@@ -9,7 +9,7 @@
 | **Vista** | `view`, `view.pagine` | Interfaccia grafica: mostra lo stato del modello e inoltra le azioni del giocatore | Modello, persistenza (solo tramite interfaccia) |
 | **Avvio** | radice del package | Crea finestra, scena, repository e navigatore | Tutte |
 
-Il modello non importa nessuna classe di JavaFX, di Gson o del file system. Per questo:
+Al modello non importa nessuna classe di JavaFX, di Gson o del file system. Per questo:
 - può essere usato da un'interfaccia diversa (console, web) senza modifiche;
 - funziona anche senza avviare l'interfaccia grafica;
 - un cambiamento nella grafica o nel formato di salvataggio non lo tocca.
