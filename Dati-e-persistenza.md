@@ -51,9 +51,8 @@ La cartella dell'utente è ottenuta con `System.getProperty("user.home")`, quind
 
 ## Garanzie
 - **Indipendenza dalla tecnologia:** l'applicazione usa solo l'interfaccia `DiarioRepository`. L'implementazione `JsonDiarioRepository` è scelta solo in `LumenApp` e può essere sostituita (ad esempio da un database) senza modificare il resto del codice.
-- **Validità dei dati:** `VoceDiario` controlla i propri valori nel costruttore compatto; si possono registrare solo partite concluse.
+- **Validità dei dati:** `VoceDiario` controlla i propri valori nel costruttore; si possono registrare solo partite concluse.
 - **Gestione degli errori:** errori di file o di formato sono segnalati con `PersistenzaException`, senza esporre dettagli dell'implementazione; un diario illeggibile mostra un messaggio invece di bloccare il gioco.
-- **Chiusura delle risorse:** i file sono gestiti con *try-with-resources*.
 - **Primo avvio:** se il file non esiste, il diario risulta vuoto.
 - **Posizione configurabile:** `JsonDiarioRepository` accetta anche un percorso nel costruttore, così si può usare un file diverso da quello predefinito.
 
