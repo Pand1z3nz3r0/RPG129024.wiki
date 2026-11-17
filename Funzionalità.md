@@ -15,7 +15,7 @@
 ### Esplorazione
 - Caverna di 10 × 12 caselle, interamente percorribile, esplorata casella per casella con le frecce o con W A S D.
 - Il giocatore vede solo le caselle attorno all'avventuriero, illuminate dalla lanterna; il resto della caverna è al buio e i mostri si scoprono avvicinandosi.
-- Partenza in basso a sinistra, porta in alto a destra, sempre appena visibile come meta.
+- Partenza in basso a sinistra, porta in alto a destra, sempre visibile come meta.
 - 12 mostri in posizioni fisse, di difficoltà crescente avvicinandosi alla porta:
 
 | Mostro | HP | AD | Quantità |
