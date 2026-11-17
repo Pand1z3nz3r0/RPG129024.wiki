@@ -1,6 +1,6 @@
 # Lumen – Documentazione del progetto
 
-**Lumen** è un gioco di ruolo a turni sviluppato in Java con interfaccia grafica JavaFX, realizzato per il corso di Metodologie di Programmazione (A.A. 2025/26).
+**Lumen** è un gioco di ruolo a turni sviluppato in Java con interfaccia grafica JavaFX.
 
 > Morvath, il Signore delle Ombre, ha rapito la principessa Elyra di Roccafiorita e l'ha trascinata nelle profondità di Ombrafonda. Un avventuriero, armato solo della propria forza e di una lanterna, deve attraversare la caverna, sconfiggere le creature che la abitano e raggiungere la porta che conduce al cuore del dungeon.
 
