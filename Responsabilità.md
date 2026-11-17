@@ -2,7 +2,7 @@
 
 ## Organizzazione in aree
 
-| Area | Package | Responsabilità | Dipende da |
+| Area | Package | Responsabilità | Dipendente |
 |---|---|---|---|
 | **Modello** | `model.personaggi`, `model.abilita`, `model.gioco` | Regole del gioco: personaggi, abilità, battaglia, mappa, partita | Nessun'altra area |
 | **Persistenza** | `persistence` | Salvataggio e lettura del diario delle avventure | Modello |
